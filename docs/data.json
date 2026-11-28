@@ -13468,6 +13468,34 @@
     "registrado": "2026-11-27T21:28:36+00:00",
     "junk": false,
     "sin_caja": false
+   },
+   {
+    "clave": "yahoo:z734223790",
+    "fuente": "yahoo",
+    "titulo": "figma 魔法少女まどか☆マギカ 巴マミ",
+    "url": "https://paypayfleamarket.yahoo.co.jp/item/z734223790",
+    "foto": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/9211d060540226817d2dc94f9924c567620a8c27/i-img900x1200-17958629657157viuqg.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "precio": 6800.0,
+    "moneda": "JPY",
+    "precio_jpy": 6800,
+    "fecha_venta": "2026-11-28T19:58:03+09:00",
+    "registrado": "2026-11-28T20:21:19+00:00",
+    "junk": false,
+    "sin_caja": false
+   },
+   {
+    "clave": "yahoo:d1253175628",
+    "fuente": "yahoo",
+    "titulo": "#k27【梱60】figma まどかマギカ 巴マミ 未開封",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/d1253175628",
+    "foto": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/0150c07ff0420d90c3c67806fc73544ed9ee9b41bb17e089fc56bbc6ba676d2d/i-img1200x900-17952236146849kwymqs34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "precio": 6361.0,
+    "moneda": "JPY",
+    "precio_jpy": 6361,
+    "fecha_venta": "2026-11-28T22:18:35+09:00",
+    "registrado": "2026-11-28T20:21:19+00:00",
+    "junk": false,
+    "sin_caja": false
    }
   ],
   "piezas_figma": [
@@ -15064,8 +15092,8 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-11-27T21:28:37+00:00",
-    "resultados": 117,
+    "fecha": "2026-11-28T20:21:19+00:00",
+    "resultados": 120,
     "error": ""
    },
    "ultima": "2026-11-28T13:17:18+00:00",
@@ -15077,7 +15105,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-11-27T21:28:39+00:00",
+    "fecha": "2026-11-28T20:21:21+00:00",
     "resultados": 50,
     "error": ""
    },
@@ -15090,7 +15118,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-11-27T21:28:42+00:00",
+    "fecha": "2026-11-28T20:21:24+00:00",
     "resultados": 40,
     "error": ""
    },
@@ -15112,7 +15140,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-11-27T21:28:44+00:00",
+    "fecha": "2026-11-28T20:21:27+00:00",
     "resultados": 48,
     "error": ""
    },
@@ -16721,89 +16749,89 @@
    "minimo": 22660,
    "maximo": 39700,
    "n": 6,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "nagisa": {
    "mediana": 64400,
    "minimo": 45000,
    "maximo": 70000,
    "n": 3,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "mami_magica": {
    "mediana": 27600,
    "minimo": 11550,
    "maximo": 55000,
    "n": 49,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "sayaka_escolar": {
    "mediana": 39800,
    "minimo": 27280,
    "maximo": 77600,
    "n": 7,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "homura_magica": {
    "mediana": 32780,
    "minimo": 11700,
    "maximo": 49900,
    "n": 23,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "madoka_escolar": {
    "mediana": 62500,
    "minimo": 27600,
    "maximo": 79200,
    "n": 12,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "homura_escolar": {
    "mediana": 49990,
    "minimo": 21600,
    "maximo": 62370,
    "n": 9,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "kyoko_magica": {
    "mediana": 18640,
    "minimo": 9130,
    "maximo": 35000,
    "n": 17,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "lotes": {
    "mediana": 117500,
    "minimo": 30000,
    "maximo": 191800,
    "n": 4,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "mami_figma": {
-   "mediana": 7546,
+   "mediana": 7500,
    "minimo": 800,
    "maximo": 20400,
-   "n": 119,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "n": 121,
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "nagisa_figma": {
    "mediana": 8580,
    "minimo": 5600,
    "maximo": 35200,
    "n": 56,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   },
   "mami_cupoche": {
    "mediana": 4548,
    "minimo": 1500,
    "maximo": 12400,
    "n": 46,
-   "fecha": "2026-11-27T21:28:36+00:00"
+   "fecha": "2026-11-28T20:21:19+00:00"
   }
  },
  "ultima_fuente": {
-  "RAH Madoka Magica|mercari|v": "2026-11-27T21:28:03+00:00",
-  "RAH Madoka Magica|yahoo|v": "2026-11-27T21:28:11+00:00",
+  "RAH Madoka Magica|mercari|v": "2026-11-28T20:20:46+00:00",
+  "RAH Madoka Magica|yahoo|v": "2026-11-28T20:20:54+00:00",
   "RAH Madoka Magica|ebay|v": "2026-11-04T13:32:51+00:00",
   "RAH Madoka Magica|mercari|a": "2026-11-28T13:16:41+00:00",
   "RAH Madoka Magica|yahoo|a": "2026-11-28T13:16:50+00:00",
@@ -16817,8 +16845,8 @@
   "figma y Cu-poche Madoka Magica|rakuma|a": "2026-11-28T13:17:26+00:00",
   "figma y Cu-poche Madoka Magica|mandarake|a": "2026-11-28T12:32:44+00:00",
   "figma y Cu-poche Madoka Magica|ebay|a": "2026-11-05T07:06:06+00:00",
-  "figma y Cu-poche Madoka Magica|mercari|v": "2026-11-27T21:28:20+00:00",
-  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-11-27T21:28:28+00:00"
+  "figma y Cu-poche Madoka Magica|mercari|v": "2026-11-28T20:21:03+00:00",
+  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-11-28T20:21:11+00:00"
  },
  "tasas": {
   "base": "JPY",
@@ -16992,7 +17020,7 @@
   },
   "fecha": 1795869102.3789248
  },
- "actualizado": "2026-11-28T13:17:35+00:00",
+ "actualizado": "2026-11-28T20:21:29+00:00",
  "articulos": [
   {
    "id": "madoka_escolar",
