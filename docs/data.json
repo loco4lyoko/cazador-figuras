@@ -14578,6 +14578,20 @@
     "registrado": "2026-12-03T15:09:04+00:00",
     "junk": false,
     "sin_caja": false
+   },
+   {
+    "clave": "yahoo:b1253301977",
+    "fuente": "yahoo",
+    "titulo": "Figmaフィグマ　魔法少女まどか☆マギカ　巴マミ　ジャンク品　　",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/b1253301977",
+    "foto": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/4059d9615e65ae727fb5552e978ca0ef24943313b1d6de6d523debe7063b615f/i-img900x1200-17953133853610vtjrbm752.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "precio": 4200.0,
+    "moneda": "JPY",
+    "precio_jpy": 4200,
+    "fecha_venta": "2026-12-06T20:21:29+09:00",
+    "registrado": "2026-12-06T20:44:19+00:00",
+    "junk": true,
+    "sin_caja": false
    }
   ],
   "piezas_figma": [
@@ -15548,6 +15562,20 @@
     "registrado": "2026-12-04T21:00:43+00:00",
     "junk": false,
     "sin_caja": false
+   },
+   {
+    "clave": "yahoo:l1254844404",
+    "fuente": "yahoo",
+    "titulo": "1円～ 未開封 figma 219 劇場版 魔法少女まどか☆マギカ 新編 叛逆の物語 百江なぎさ",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/l1254844404",
+    "foto": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/fc85c16be9838db7e534ef90917dfa87e8a49b506c7cb8beb549286352f129c0/i-img600x600-179634772156512nbhvm15960.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "precio": 7425.0,
+    "moneda": "JPY",
+    "precio_jpy": 7425,
+    "fecha_venta": "2026-12-06T22:45:18+09:00",
+    "registrado": "2026-12-06T20:44:19+00:00",
+    "junk": false,
+    "sin_caja": false
    }
   ],
   "mami_cupoche": [
@@ -16230,8 +16258,8 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-05T20:43:04+00:00",
-    "resultados": 119,
+    "fecha": "2026-12-06T20:44:19+00:00",
+    "resultados": 120,
     "error": ""
    },
    "ultima": "2026-12-06T20:11:14+00:00",
@@ -16243,7 +16271,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-05T20:43:06+00:00",
+    "fecha": "2026-12-06T20:44:21+00:00",
     "resultados": 50,
     "error": ""
    },
@@ -16256,7 +16284,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-05T20:43:08+00:00",
+    "fecha": "2026-12-06T20:44:24+00:00",
     "resultados": 40,
     "error": ""
    },
@@ -16278,7 +16306,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-05T20:43:11+00:00",
+    "fecha": "2026-12-06T20:44:27+00:00",
     "resultados": 48,
     "error": ""
    },
@@ -17887,89 +17915,89 @@
    "minimo": 22660,
    "maximo": 40000,
    "n": 7,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "nagisa": {
    "mediana": 64400,
    "minimo": 45000,
    "maximo": 70000,
    "n": 3,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "mami_magica": {
    "mediana": 27600,
    "minimo": 11550,
    "maximo": 55000,
    "n": 49,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "sayaka_escolar": {
    "mediana": 39800,
    "minimo": 27280,
    "maximo": 77600,
    "n": 7,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "homura_magica": {
    "mediana": 33055,
    "minimo": 11700,
    "maximo": 49900,
    "n": 26,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "madoka_escolar": {
    "mediana": 65001,
    "minimo": 27600,
    "maximo": 82000,
    "n": 13,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "homura_escolar": {
    "mediana": 49990,
    "minimo": 21600,
    "maximo": 62370,
    "n": 9,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "kyoko_magica": {
    "mediana": 19000,
    "minimo": 9130,
    "maximo": 35000,
    "n": 19,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "lotes": {
    "mediana": 117500,
    "minimo": 30000,
    "maximo": 191800,
    "n": 4,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "mami_figma": {
    "mediana": 7500,
    "minimo": 800,
    "maximo": 20400,
    "n": 123,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "nagisa_figma": {
    "mediana": 8580,
    "minimo": 5600,
    "maximo": 35200,
-   "n": 59,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "n": 60,
+   "fecha": "2026-12-06T20:44:19+00:00"
   },
   "mami_cupoche": {
    "mediana": 4595,
    "minimo": 1500,
    "maximo": 12400,
    "n": 47,
-   "fecha": "2026-12-05T20:43:03+00:00"
+   "fecha": "2026-12-06T20:44:19+00:00"
   }
  },
  "ultima_fuente": {
-  "RAH Madoka Magica|mercari|v": "2026-12-05T20:42:31+00:00",
-  "RAH Madoka Magica|yahoo|v": "2026-12-05T20:42:39+00:00",
+  "RAH Madoka Magica|mercari|v": "2026-12-06T20:43:47+00:00",
+  "RAH Madoka Magica|yahoo|v": "2026-12-06T20:43:55+00:00",
   "RAH Madoka Magica|ebay|v": "2026-11-04T13:32:51+00:00",
   "RAH Madoka Magica|mercari|a": "2026-12-06T20:10:41+00:00",
   "RAH Madoka Magica|yahoo|a": "2026-12-06T20:10:49+00:00",
@@ -17983,8 +18011,8 @@
   "figma y Cu-poche Madoka Magica|rakuma|a": "2026-12-06T20:11:22+00:00",
   "figma y Cu-poche Madoka Magica|mandarake|a": "2026-12-06T19:26:39+00:00",
   "figma y Cu-poche Madoka Magica|ebay|a": "2026-11-05T07:06:06+00:00",
-  "figma y Cu-poche Madoka Magica|mercari|v": "2026-12-05T20:42:48+00:00",
-  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-12-05T20:42:56+00:00"
+  "figma y Cu-poche Madoka Magica|mercari|v": "2026-12-06T20:44:03+00:00",
+  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-12-06T20:44:11+00:00"
  },
  "tasas": {
   "base": "JPY",
@@ -18158,7 +18186,7 @@
   },
   "fecha": 1796585141.9578025
  },
- "actualizado": "2026-12-06T20:11:30+00:00",
+ "actualizado": "2026-12-06T20:44:28+00:00",
  "articulos": [
   {
    "id": "madoka_escolar",
