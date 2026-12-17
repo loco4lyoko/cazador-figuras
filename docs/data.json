@@ -17614,8 +17614,8 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-16T21:15:40+00:00",
-    "resultados": 114,
+    "fecha": "2026-12-17T17:58:33+00:00",
+    "resultados": 119,
     "error": ""
    },
    "ultima": "2026-12-17T14:20:05+00:00",
@@ -17627,7 +17627,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-16T21:15:42+00:00",
+    "fecha": "2026-12-17T17:58:35+00:00",
     "resultados": 50,
     "error": ""
    },
@@ -17640,7 +17640,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-16T21:15:44+00:00",
+    "fecha": "2026-12-17T17:58:38+00:00",
     "resultados": 40,
     "error": ""
    },
@@ -17662,7 +17662,7 @@
    "fallas_seguidas": 0,
    "avisado": false,
    "diagnostico": {
-    "fecha": "2026-12-16T21:15:47+00:00",
+    "fecha": "2026-12-17T17:58:40+00:00",
     "resultados": 48,
     "error": ""
    },
@@ -19271,89 +19271,89 @@
    "minimo": 22660,
    "maximo": 40000,
    "n": 7,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "nagisa": {
    "mediana": 64400,
    "minimo": 45000,
    "maximo": 70000,
    "n": 3,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "mami_magica": {
    "mediana": 27600,
    "minimo": 11550,
    "maximo": 55000,
    "n": 49,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "sayaka_escolar": {
    "mediana": 39800,
    "minimo": 27280,
    "maximo": 77600,
    "n": 7,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "homura_magica": {
    "mediana": 33055,
    "minimo": 11700,
    "maximo": 49900,
    "n": 26,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "madoka_escolar": {
    "mediana": 65001,
    "minimo": 27600,
    "maximo": 82000,
    "n": 13,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "homura_escolar": {
    "mediana": 49990,
    "minimo": 21600,
    "maximo": 62370,
    "n": 9,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "kyoko_magica": {
    "mediana": 18820,
    "minimo": 9130,
    "maximo": 35000,
    "n": 20,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "lotes": {
    "mediana": 117500,
    "minimo": 30000,
    "maximo": 191800,
    "n": 4,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "mami_figma": {
    "mediana": 7575,
    "minimo": 800,
    "maximo": 20400,
    "n": 128,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "nagisa_figma": {
    "mediana": 8600,
    "minimo": 5600,
    "maximo": 35200,
    "n": 63,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   },
   "mami_cupoche": {
    "mediana": 4595,
    "minimo": 1500,
    "maximo": 12400,
    "n": 47,
-   "fecha": "2026-12-16T21:15:39+00:00"
+   "fecha": "2026-12-17T17:58:32+00:00"
   }
  },
  "ultima_fuente": {
-  "RAH Madoka Magica|mercari|v": "2026-12-16T21:15:05+00:00",
-  "RAH Madoka Magica|yahoo|v": "2026-12-16T21:15:14+00:00",
+  "RAH Madoka Magica|mercari|v": "2026-12-17T17:58:00+00:00",
+  "RAH Madoka Magica|yahoo|v": "2026-12-17T17:58:08+00:00",
   "RAH Madoka Magica|ebay|v": "2026-11-04T13:32:51+00:00",
   "RAH Madoka Magica|mercari|a": "2026-12-17T14:19:30+00:00",
   "RAH Madoka Magica|yahoo|a": "2026-12-17T14:19:38+00:00",
@@ -19367,8 +19367,8 @@
   "figma y Cu-poche Madoka Magica|rakuma|a": "2026-12-17T14:20:14+00:00",
   "figma y Cu-poche Madoka Magica|mandarake|a": "2026-12-17T13:35:31+00:00",
   "figma y Cu-poche Madoka Magica|ebay|a": "2026-11-05T07:06:06+00:00",
-  "figma y Cu-poche Madoka Magica|mercari|v": "2026-12-16T21:15:23+00:00",
-  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-12-16T21:15:31+00:00"
+  "figma y Cu-poche Madoka Magica|mercari|v": "2026-12-17T17:58:17+00:00",
+  "figma y Cu-poche Madoka Magica|yahoo|v": "2026-12-17T17:58:25+00:00"
  },
  "tasas": {
   "base": "JPY",
@@ -19542,7 +19542,7 @@
   },
   "fecha": 1797489538.824453
  },
- "actualizado": "2026-12-17T14:20:22+00:00",
+ "actualizado": "2026-12-17T17:58:42+00:00",
  "articulos": [
   {
    "id": "madoka_escolar",
